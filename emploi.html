@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Emploi du Temps</title>
+
+<style>
+body {
+    font-family: "Times New Roman", serif;
+    margin: 30px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header img {
+    height: 85px;
+}
+
+.center {
+    text-align: center;
+    line-height: 1.4;
+}
+
+.center h3 {
+    margin: 2px;
+    font-weight: normal;
+}
+
+.center h2 {
+    margin: 5px;
+    font-weight: bold;
+}
+
+/* Year */
+.year {
+    text-align: right;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 6px;
+    font-size: 13px;
+    vertical-align: top;
+}
+
+th {
+    background-color: #efefef;
+    font-weight: bold;
+}
+
+.day {
+    font-weight: bold;
+    background-color: #e3e3e3;
+    text-align: center;
+}
+
+.red {
+    color: red;
+    font-weight: bold;
+}
+
+/* تحسين الطباعة */
+@media print {
+    body {
+        margin: 10px;
+    }
+    .header img {
+        height: 70px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+    <!-- توقيع -->
+    <div>
+        <img src="signature.jpg">
+        <div style="font-size:12px;">Chef de Département</div>
+    </div>
+
+    <!-- وسط -->
+    <div class="center">
+        <h3>الكلية متعددة التخصصات – ورزازات</h3>
+        <h3>FACULTÉ POLYDISCIPLINAIRE DE OUARZAZATE</h3>
+        <h2>Emploi Du Temps « Provisoire » — IAIL S2</h2>
+    </div>
+
+    <!-- لوغو -->
+    <div>
+        <img src="logo.jpg">
+    </div>
+
+</div>
+
+<div class="year">Année Universitaire 2025-2026</div>
+
+<table>
+
+<tr>
+<th></th>
+<th>9h à 10h30</th>
+<th>10h30 à 12h</th>
+<th>12h15 à 13h45</th>
+<th>13h45 à 15h15</th>
+<th>15h30 à 17h</th>
+<th>17h à 18h30</th>
+</tr>
+
+<tr>
+<td class="day">Lundi</td>
+<td>Programmation Python 2<br>Prof M. Laraqui<br>Cours - Amphi A</td>
+<td>Algorithmes et Programmation C 2<br>Prof H. Oudani<br>Cours - Amphi A</td>
+<td></td>
+<td>Algorithmes et Programmation C 2<br><span class="red">Td/Tp Grp1 - Salle P2</span></td>
+<td>Programmation Python 2<br><span class="red">Td/Tp Grp3 - Salle P2</span></td>
+<td>Programmation Python 2<br><span class="red">Td/Tp Grp2 - Salle P2</span></td>
+</tr>
+
+<tr>
+<td class="day">Mardi</td>
+<td>Programmation Python 2<br><span class="red">Td/Tp Grp1 - Salle P2</span></td>
+<td></td>
+<td>Digital Skills & Intelligence Artificielle<br>Cours - Amphi A</td>
+<td>Digital Skills & Intelligence Artificielle<br>Td/Tp - Amphi A</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td class="day">Mercredi</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Algorithmes et Programmation C 2<br><span class="red">Td/Tp Grp2 - Salle P2</span></td>
+<td>Algèbre 2<br>TD - Amphi A</td>
+<td>Analyse 2<br>TD - Amphi A</td>
+</tr>
+
+<tr>
+<td class="day">Jeudi</td>
+<td>Traitement du Signal<br>Cours - Amphi A</td>
+<td>Traitement du Signal<br>TD - Amphi A</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td class="day">Vendredi</td>
+<td>Algèbre 2<br>Cours - Amphi C</td>
+<td>Analyse 2<br>Cours - Amphi C</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td class="day">Samedi</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Programmation Web 1<br>Cours - Salle P1</td>
+<td><span class="red">Td/Tp - Salle P2</span></td>
+</tr>
+
+</table>
+
+</body>
+</html>
